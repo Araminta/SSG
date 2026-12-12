@@ -1,2 +1,2 @@
-Color palettes create using Coolors.
+Color palettes created using Coolors.
 https://coolors.co
